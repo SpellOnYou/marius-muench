@@ -2,13 +2,11 @@
 
 Artist portfolio for **Marius Münch** (horror illustrator, Germany). Static HTML/CSS for GitHub Pages. English copy. No commissions.
 
-Public references used for the bio and titles: [Instagram @m.m.muench](https://www.instagram.com/m.m.muench/), [Cara @muench](https://cara.app/muench), [Maria Made of Wax — HS Mannheim](https://www.gestaltung.hs-mannheim.de/arbeiten/abschlussarbeiten/detail/maria-made-of-wax).
+Public references: [Instagram @m.m.muench](https://www.instagram.com/m.m.muench/), [Cara @muench](https://cara.app/muench).
 
 ## Preview
 
-If a local server is already running on port 4173, open http://127.0.0.1:4173/
-
-Otherwise open `index.html` in a browser, or serve the folder with any static server.
+Serve the folder with any static server, or open `index.html` in a browser.
 
 ## Pages
 
@@ -25,11 +23,7 @@ Otherwise open `index.html` in a browser, or serve the folder with any static se
 2. Put them in `assets/work/` (e.g. `locustboy.jpg`).
 3. In `index.html` and `work.html`, replace the matching `.placeholder` block with an `<img src="assets/work/...">`.
 
-`maria-made-of-wax.png` is already included (public thesis title card).
-
 ## Publish (GitHub Pages + domain)
-
-Same pattern as a `username.github.io` user site:
 
 1. Push this folder to a GitHub repository. For a root site, name it `YourUser.github.io`.
 2. Settings → Pages → Deploy from branch `main`, folder `/ (root)`.

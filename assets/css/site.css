@@ -149,6 +149,10 @@ a:hover { color: var(--brass); }
   inset: 0;
   z-index: -2;
   animation: bleed 1.4s ease-out both;
+  background:
+    radial-gradient(ellipse at 72% 18%, rgba(163, 75, 50, 0.22), transparent 48%),
+    radial-gradient(ellipse at 18% 70%, rgba(176, 141, 87, 0.12), transparent 42%),
+    linear-gradient(165deg, #1a1410 0%, #090807 48%, #120e0c 100%);
 }
 
 .hero-media img {
@@ -164,8 +168,7 @@ a:hover { color: var(--brass); }
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(9, 8, 7, 0.25) 0%, rgba(9, 8, 7, 0.55) 42%, rgba(9, 8, 7, 0.96) 100%),
-    radial-gradient(ellipse at 70% 20%, rgba(163, 75, 50, 0.18), transparent 50%);
+    linear-gradient(180deg, rgba(9, 8, 7, 0.2) 0%, rgba(9, 8, 7, 0.45) 42%, rgba(9, 8, 7, 0.96) 100%);
 }
 
 .hero-copy {
