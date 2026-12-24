@@ -2,7 +2,7 @@
 
 Artist portfolio for **Marius Münch**. Static HTML/CSS for GitHub Pages. English copy. No commissions.
 
-Public references: [Instagram @m.m.muench](https://www.instagram.com/m.m.muench/), [Cara @muench](https://cara.app/muench).
+Public reference: [Cara @muench](https://cara.app/muench).
 
 ## Preview
 
@@ -19,7 +19,7 @@ Serve the folder with any static server, or open `index.html` in a browser.
 
 ## Add real artwork
 
-1. Export images from Instagram / your archive.
+1. Export images from your archive.
 2. Put them in `assets/work/` (e.g. `locustboy.jpg`).
 3. In `index.html` and `work.html`, replace the matching `.placeholder` block with an `<img src="assets/work/...">`.
 
