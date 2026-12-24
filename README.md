@@ -17,11 +17,20 @@ Serve the folder with any static server, or open `index.html` in a browser.
 | About | `about.html` |
 | Contact | `contact.html` |
 
-## Add real artwork
+## Add artwork
 
-1. Export images from your archive.
-2. Put them in `assets/work/` (e.g. `locustboy.jpg`).
-3. In `index.html` and `work.html`, replace the matching `.placeholder` block with an `<img src="assets/work/...">`.
+The gallery shows image files from `assets/work/`. No HTML edit is needed when the file name matches the piece.
+
+| Piece | File name |
+| --- | --- |
+| Locustboy | `locustboy.jpg` |
+| Odonata Christus | `odonata-christus.jpg` |
+| Schneckman | `schneckman.jpg` |
+| Feverdream of a monk | `feverdream.jpg` |
+
+`.jpeg`, `.png`, `.webp`, and `.gif` also work. Upload the files on GitHub: open `assets/work`, choose **Add file → Upload files**, then commit. The live site picks them up after GitHub Pages rebuilds.
+
+Until a file is present, that slot stays a titled placeholder.
 
 GitHub Pages allows artistic work, and can restrict graphic sexual depictions. Keep the public gallery within those rules.
 

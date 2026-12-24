@@ -34,43 +34,38 @@
 
       <section class="section">
         <div class="gallery">
-          <div class="gallery-item">
+          <figure class="gallery-item is-empty" id="locustboy" data-file="locustboy" data-lightbox>
+            <img alt="Locustboy" hidden>
             <div class="placeholder" data-label="Locustboy" aria-hidden="true"></div>
-            <div class="gallery-caption">
+            <figcaption class="gallery-caption">
               <strong>Locustboy</strong>
               <span>Watching the end of times</span>
-            </div>
-          </div>
-          <div class="gallery-item">
+            </figcaption>
+          </figure>
+          <figure class="gallery-item is-empty" id="odonata-christus" data-file="odonata-christus" data-lightbox>
+            <img alt="Odonata Christus" hidden>
             <div class="placeholder" data-label="Odonata Christus" aria-hidden="true"></div>
-            <div class="gallery-caption">
+            <figcaption class="gallery-caption">
               <strong>Odonata Christus</strong>
               <span>From a dream of a dried dragonfly</span>
-            </div>
-          </div>
-          <div class="gallery-item">
+            </figcaption>
+          </figure>
+          <figure class="gallery-item is-empty" id="schneckman" data-file="schneckman" data-lightbox>
+            <img alt="Schneckman" hidden>
             <div class="placeholder" data-label="Schneckman" aria-hidden="true"></div>
-            <div class="gallery-caption">
+            <figcaption class="gallery-caption">
               <strong>Schneckman</strong>
               <span>Creature for a small pixel game</span>
-            </div>
-          </div>
-          <div class="gallery-item">
+            </figcaption>
+          </figure>
+          <figure class="gallery-item is-empty" id="feverdream" data-file="feverdream" data-lightbox>
+            <img alt="Feverdream of a monk" hidden>
             <div class="placeholder" data-label="Feverdream" aria-hidden="true"></div>
-            <div class="gallery-caption">
+            <figcaption class="gallery-caption">
               <strong>Feverdream of a monk</strong>
               <span>Illustration</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="section">
-        <div class="section-head">
-          <h2>Elsewhere</h2>
-        </div>
-        <div class="prose">
-          <p>A few pieces are also on <a href="https://cara.app/muench" rel="noopener noreferrer" target="_blank">Cara</a>.</p>
+            </figcaption>
+          </figure>
         </div>
       </section>
     </main>
@@ -80,5 +75,13 @@
       <a href="contact.html">Contact</a>
     </footer>
   </div>
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" data-close>Close</button>
+    <figure>
+      <img alt="">
+      <figcaption></figcaption>
+    </figure>
+  </div>
+  <script src="assets/js/gallery.js"></script>
 </body>
 </html>
